@@ -1,0 +1,20 @@
+name: gaylord
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - numpy
+  - pandas
+  - xarray
+  - matplotlib
+  - cartopy
+  - metpy
+  - cfgrib
+  - eccodes
+  - netcdf4
+  - arm_pyart
+  - pip
+  - pip:
+      - herbie-data
+      - nexradaws
+      - cdsapi
