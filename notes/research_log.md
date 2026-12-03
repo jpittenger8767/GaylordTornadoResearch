@@ -2,17 +2,65 @@
 Dated entries: what I did, what I found, what to do next.
 
 ## Current status
+- Researching...
 
 ## Open questions
+- What were the exact environmental paramters across the Lake, eastern coast of Wisconsin, and western coast of Michigan that allowed the storm to maintain?
+- Are there past instances of strong mesocyclone development in a similar scenario as the Gaylord tornado?
+- What can be done to allow us to better forecast events like this? 
 
 ## Log
+### 2026-12-02
+- Finished notes on Ungar (2023)
 ### 2026-12-01
 - Project set up. Event: 20 May 2022 Gaylord EF3. Focus: Lake Michigan crossing.
 - Finished notes on GLOMW talk by John Boris.
 - Finished notes on Graham et al. 
+- Wrote some introduction.
 
 ## Paper Notes
-### Graham et al. (2004)
+## Ungar and Coniglio (2023) [Using Radiosonde Observations to Assess the “Three Ingredients Method” to Forecast QLCS Mesovortices]
+### Central Question
+- How do we forecast QLCS tornadic development already? How accurate is this forecasting method, and in what conditions?
+#### Methods and Data 
+- QLCS systems are able to form "mesovorticies" (MVs), where most of the threat of strong winds and tornadic development occurs along the line.
+- These are particularly difficult to forecast, especially considering the relative strengh of tornardic development within one, and hence lead to the creation of the "Three Ingredients Method" (3IM).
+- The 3IM helps determine if a QLCS if favored to develop MVs, and constitutes three ingredients.
+1. A portion of the QLCS in which the system cold pool and ambient low-level shear are nearly balanced or slightly shear dominant,
+    - The first parameter covers the balance of vorticity and low level shear. In simplified conditions, a certain amount of low-level shear is needed to balance the vorticity from the cold pool and maximize environmental lifting.
+    - However, if the environment is too shear dominant, an inflowing parcel will lean in the downshear direction and typically be weaker than their balanced counterparts (if they are non-supercellular)
+    - Shear above the cold pool or initiated by a rear-inflow jet can also contribute to an increase in lifting that will allow for a more balanced system.
+2. Where 0-3km line-normal bulk shear magnitudes are greater than or equal to 30kts, and,
+    - Likelihood of MVs increases as line-normal bulk shear crosses this threshold. This provides the necessary shear for the system to balance its cold pool, and hence create a strong enough lift.
+3. Where a rear-inflow jet (RIJ) or enhanced outflow causes a surge or bow in the line.
+    - Horizontal vorticity (shear) is allowed to be tilted downards into cyclonic vorticity, which then aids in the strength of MVs as a result of the RIJ.
+#### Methods and Data (Assessment of Ingredients)
+1. Ingredient 1
+    - A system is assumed to be balanced if its gust front/cold pool is located near the region of high radar reflectivity. This signifies a nearly upright convection
+    - A system with its gust front well in front of the region of high radar refletivity is assumed to be cold pool dominant, or shear dominant if its updrafts are tilted away from the cold pool.
+    - In practice, the gust front is recognized through a sharp gradient in spectrum width and radar velocity. This is defined as the updraft-downdraft convergence zone (UDCZ).
+    - This distance between the UDCZ and high reflectivity in the line can be used to approximate the balance of the system. This is known as the the U-to-R Distance.
+2. Ingredient 2
+    - We are able to define the 0-3km shear (3Shear) using the sounding associated with each QLCS event. This allowed the reseachers to be able to measure the line-normal bulk shear magnitudes in the system.
+3. Ingredient 3
+    - A surge was noted to occur any segment where an otherwise "straight" (Meridional) UCDZ was perturbed. This would show as a bowing segment in a radar view.
+#### Methods and Data (Radar Assessment of MVs)
+- An area of storm-scale rotation was considered an MV if it had a VROT of greater than 20kts, the VROT criterian was met at every scan below 8000 ft, and it persisted for at least two full volume scans.
+- "Nudgers" tended to raise forecaster awareness of tornadic MVs, with a particular focus on 0-3km instability. However, non-nudger variables such as lapse rate and LCL height may also have an effect on tornadic MVs
+#### Findings (Statistics)
+- A storm-scale rotation is considered to be an MV if it has a VROT greater than 20kts, and holds this for every scan below 8000ft, and persists for at least two full volume scans.
+- Ingredient 1 depends on ingredient 2 (i.e a 3shear of above 30kts.)
+- U-to-R distance, however, seems to be effected by other variables, as only 7% of its variance is described by the sufficent line-normal bulk shear of 30kts. It may be important to anaylze what exactly causes changes in U-to-R distance.
+- ~79% of the lines that developed MVs had a U-to-R distance between -4 and 4 km (using 50 dBZ as the threshold). This percentage increases to 90% if the distance is increased to a threshold of 5 km.
+- While the 3IM states that a ~30kts line-normal bulk shear is most concurrent for MV development, the study shows that a significant amount occured under the treshold (~44% of the MV-genesis segments).
+- Therefore, a substantially lower amount of bulk shear may be considered when considering the 2nd ingredient of the 3IM method.
+- 85% of the MV-genesis segments had an associated surge of a rear-inflow jet or similar, meaning the 3rd ingredient has a significant effet on MV development.
+#### Relevance, gaps, etc.
+- This is relevant to the Gaylord storm, as it was an MV associated with a QLCS that spawned the tornado to begin with. This gives a bit of insight into what could have caused that MV to develop and sustain as it formed in Northern Lower Michigan. We can analyze the multiple variables the study provides to see how the MV developed.
+- Was the environment in the Gaylord storm conducive for MV development based on this study?
+- bib key: ungar2023
+
+### Graham et al. (2004) [LOWER MICHIGAN MCS CLIMATOLOGY: TRENDS, PATTERN TYPES, AND MARINE LAYER IMPACTS]
 #### Central Question
 - What impact, if any, does the marine layer have on an existing convection as it crosses the body of water?
 #### Methods and Data (General Descriptions)
@@ -54,7 +102,7 @@ Dated entries: what I did, what I found, what to do next.
 - Relevance: Very relevant to our study. Details the specific event that occured with the Gaylord tornado (A deep or regular southwest flow event), and how these MCS systems maintained their strength.
 - Gaps: What exactly allowed for the storm to develop the bookend vortex when it reached the land, which allowed for an OBS and subsequent mesocyclone development?
 - bib key: graham2004
-### Boris (2023), GLOMW talk
+### Boris (2023), [GLOMW talk]
 #### Central Question
 - What is the environment and the synoptics surrounding the 20 May 2022 Gaylord EF3?
 #### Methods and Data (Environment)
